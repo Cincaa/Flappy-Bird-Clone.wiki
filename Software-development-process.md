@@ -92,17 +92,17 @@ The score increases by one as the bird passes by a set of columns. Furthermore, 
 Adding a Rigidbody2D component to the Bird puts it under the control of the physics engine. By itself, this means that the sprite will be affected by gravity and can be controlled from scripts using forces. By adding the appropriate collider component, the sprite will also respond to collisions with other sprites. This behaviour comes entirely from Unity's physics system; very little code is required to get impressive and authentic physical behaviour and allows for "emergent" gameplay that was not explicitly coded into the game.
 
 **Settings for the Bird using Rigidbody2D:**
-*BodyType: Dynamic (The physical behaviour type of the Rigidbody2D)
-*Material: None (Physics Material 2d)
-*Simulated: true (Indicates whether the rigid body should be simulated or not by the physics system)
-*UseAutoMass: false (Should the total rigid-body mass be automatically calculated from the [[Collider2D.density]] of attached colliders?)
-*Mass: 1 (Mass of the Rigidbody)
-*LinearDrag: 0 (Coefficient of linear drag)
-*AngularDrag: 0.05 (Coefficient of angular drag)
-*GravityScale: 1 (The degree to which this object is affected by gravity)
-*CollisionDetection: Discrete (The method used by the physics engine to check if two objects have collided)
-*SleepingMode: Start Awake (The sleep state that the bird will initially be in)
-*Interpolate: None (Physics interpolation used between updates)
+* BodyType: Dynamic (The physical behaviour type of the Rigidbody2D)
+* Material: None (Physics Material 2d)
+* Simulated: true (Indicates whether the rigid body should be simulated or not by the physics system)
+* UseAutoMass: false (Should the total rigid-body mass be automatically calculated from the [[Collider2D.density]] of attached colliders?)
+* Mass: 1 (Mass of the Rigidbody)
+* LinearDrag: 0 (Coefficient of linear drag)
+* AngularDrag: 0.05 (Coefficient of angular drag)
+* GravityScale: 1 (The degree to which this object is affected by gravity)
+* CollisionDetection: Discrete (The method used by the physics engine to check if two objects have collided)
+* SleepingMode: Start Awake (The sleep state that the bird will initially be in)
+* Interpolate: None (Physics interpolation used between updates)
 
 2. Animator
 * class in UnityEngine
