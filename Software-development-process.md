@@ -20,12 +20,12 @@ The aim of Flappy Bird is to navigate the bird through the columns. The player s
 ## Development setup 
  
 ### Installation: 
-Unity 5.5.0f3
-Git Bash
+* Unity 5.5.0f3
+* Git Bash
 ### Management Tools  
-Github 
-PivotalTracker 
-Lucidcharts 
+* Github 
+* PivotalTracker 
+* Lucidcharts 
 
 ## Game goals 
 * Our version of Flappy bird has a ‘cartoon-style’ non-realistic 2D physics using Unity’s built in 2D Physics system. 
