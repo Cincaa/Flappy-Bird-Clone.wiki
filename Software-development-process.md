@@ -16,5 +16,22 @@ Playing games bring people together, it is the competition among peers that adds
  
 ## Aim of the game 
 The aim of Flappy Bird is to navigate the bird through the columns. The player scores one point for each set of  columns successfully passed. 
+
+## Development setup 
+ 
+### Installation: 
+Unity 5.5.0f3
+Git Bash
+### Management Tools  
+Github 
+PivotalTracker 
+Lucidcharts 
+
+## Game goals 
+* Our version of Flappy bird has a ‘cartoon-style’ non-realistic 2D physics using Unity’s built in 2D Physics system. 
+* Create performant endless style game by moving the world instead of the player 
+* Optimizing the game by using object pooling to create the illusion of many objects, using only a few 
+
+
  
 
