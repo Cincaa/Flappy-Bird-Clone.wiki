@@ -69,22 +69,23 @@ The score increases by one as the bird passes by a set of columns. Furthermore, 
 * ColumnSprite  
 * GrassThinSprite 
 * SkyTileSprite 
-**picture2**
+[[images/picture2.png]]
+**Fig. 1**
  
  
 ## UML
 
 ### Bird state diagram
 
-**picture3**
+[[images/picture3.png]]
 
 ### Class diagram
 
-**picture4**
+[[images/picture4.png]]
 
 ## Scripting API:  
 ### Unity data structures used in this project:
-1. Rigidbody2D
+**1. Rigidbody2D**
 * class in UnityEngine
 * Inherits from:Component
 * Implemented in:UnityEngine.Physics2DModule
@@ -104,39 +105,40 @@ Adding a Rigidbody2D component to the Bird puts it under the control of the phys
 * SleepingMode: Start Awake (The sleep state that the bird will initially be in)
 * Interpolate: None (Physics interpolation used between updates)
 
-2. Animator
+**2. Animator**
 * class in UnityEngine
 * Inherits from:Behaviour
 * Implemented in:UnityEngine.AnimationModule
 * Description:Interface to control the Mecanim animation system.
 
-3. SpriteRenderer
+**3. SpriteRenderer**
 * class in UnityEngine
 * Inherits from:Renderer
 * Implemented in:UnityEngine.CoreModule
 * Description: Renders a Sprite for 2D graphics.
 * The Sprite Renderer component renders the Bird and controls how it visually appears in the scene.When you create a Sprite (GameObject > 2D Object > Sprite), Unity automatically creates a GameObject with the Sprite Renderer component attached. 
-**picture5**
-4. PolygonCollider2D
+[[images/picture5.png]]
+
+**4. PolygonCollider2D**
 * class in UnityEngine
 * Inherits from: Collider2D
 * Implemented in: UnityEngine.Physics2DModule
 * Description: Collider for 2D physics representing an arbitrary polygon defined by its vertices.
-**picture6**
+[[images/picture6.png]]
 
-5. BoxCollider2D
+**5. BoxCollider2D**
 * class in UnityEngine
 * Inherits from:Collider2D
 * Implemented in:UnityEngine.Physics2DModule
 * Description: Collider for 2D physics representing an axis-aligned rectangle.
 
-6. GameObject
+**6. GameObject**
 * class in UnityEngine
 * Inherits from:Object
 * Implemented in:UnityEngine.CoreModule
 * Description: Base class for all entities in Unity Scenes.
 
-7. Vector2
+**7. Vector2**
 * struct in UnityEngine
 * Implemented in:UnityEngine.CoreModule
 * Description: Representation of 2D vectors and points.
@@ -153,9 +155,10 @@ In our project we used a design pattern named **‘Object Pooling’**. The obje
 
 Object pools are primarily used for **performance**: in some circumstances, object pools significantly improve performance. Object pools complicate object lifetime, as objects obtained from and returned to a pool are not actually created or destroyed at this time, and thus require care in implementation. (Wikipedia)
 
-We used an Object pool in our game in order to spawn a set of columns, and then reposition them once we needed new ones. Instead of spawning hundreds of columns, we spawned 5 columns and recycle them once they become invisible. We’ve done that by generating random positions along the y axis, so that the columns have different ‘heights’, but the distance between 2 consecutive columns remains the same. When the number of columns is greater than the pool size, reset the currentColumn to zero (which means the columns is returned to the pool, allowing it to be used again in the future).
+We used an Object pool in our game in order to spawn a set of columns, and then reposition them once we needed new ones. Instead of spawning hundreds of columns, we spawned 5 columns and recycle them once they become invisible. We’ve done that by generating random positions along the y-axis, so that the columns have different ‘heights’, but the distance between 2 consecutive columns remains the same. When the number of columns is greater than the pool size, reset the currentColumn to zero (which means the columns is returned to the pool, allowing it to be used again in the future).
 
-**picture7**
+[[images/picture7.png]]
+In this picture it is shown the scene (above), as the developer can see it, and the game (below), as it seen by the player. In the scene, the columns are spawned as a set of 5, at different positions on y-asix.   
 
 
 
