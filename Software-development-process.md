@@ -33,7 +33,7 @@ The aim of Flappy Bird is to navigate the bird through the columns. The player s
 * Optimizing the game by using object pooling to create the illusion of many objects, using only a few 
 
 ## Gameplay 
-**picture1**
+[[images/picture1.png]]
 Flappy Bird is a side-scrolling Desktop game featuring 2D non-realistic physics style graphics. The objective is to direct a flying bird that moves continuously to the right, between sets of columns. If the player touches the columns, they lose. Restarting the game can be easily done by a simple click. The bird briefly flaps upward each time that the player clicks the mouse; if the mouse is not clicked, the bird falls because of gravity; each pair of columns that it navigates between earns the player a single point. 
 The game has a linear pattern progress, as the columns always have the same gap between them and there is no end to the running track. 
  
