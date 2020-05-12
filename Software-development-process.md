@@ -69,6 +69,7 @@ The score increases by one as the bird passes by a set of columns. Furthermore, 
 * ColumnSprite  
 * GrassThinSprite 
 * SkyTileSprite 
+
 [[images/picture2.png]]
 **Fig. 1**
  
